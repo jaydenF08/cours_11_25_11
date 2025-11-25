@@ -1,0 +1,32 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "extOSC", "extOSC.csproj", "{71A6E64C-29DF-6A08-1055-BE77B3CCFE47}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "extOSC.Editor", "extOSC.Editor.csproj", "{7B46D890-88A1-9F92-2911-2FD74F24200D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{451B8343-067E-0CD9-89A6-3AD398BAC1C1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{71A6E64C-29DF-6A08-1055-BE77B3CCFE47}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{71A6E64C-29DF-6A08-1055-BE77B3CCFE47}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{71A6E64C-29DF-6A08-1055-BE77B3CCFE47}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{71A6E64C-29DF-6A08-1055-BE77B3CCFE47}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7B46D890-88A1-9F92-2911-2FD74F24200D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7B46D890-88A1-9F92-2911-2FD74F24200D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7B46D890-88A1-9F92-2911-2FD74F24200D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7B46D890-88A1-9F92-2911-2FD74F24200D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{451B8343-067E-0CD9-89A6-3AD398BAC1C1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{451B8343-067E-0CD9-89A6-3AD398BAC1C1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{451B8343-067E-0CD9-89A6-3AD398BAC1C1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{451B8343-067E-0CD9-89A6-3AD398BAC1C1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
